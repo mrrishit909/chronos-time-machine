@@ -1,0 +1,19 @@
+{
+ "base": "http://127.0.0.1:8500",
+ "clients": 32,
+ "seconds": 10,
+ "requests": 33107,
+ "rps": 3311,
+ "p50": 8.2,
+ "p95": 16.8,
+ "p99": 25.5,
+ "errors": 0,
+ "perRouteP95": {
+  "/v1/time/117/snapshot": 13.2,
+  "/v1/time/-500/snapshot": 13.1,
+  "/v1/events": 12.8,
+  "/v1/entities/han-dynasty/relationships": 12.9,
+  "/v1/search": 13.2,
+  "/v1/boundaries": 21.5
+ }
+}

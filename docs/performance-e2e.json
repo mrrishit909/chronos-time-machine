@@ -1,0 +1,32 @@
+{
+ "note": "headless Chrome on this machine's GPU (Metal); localhost",
+ "loadToReadyMs": 239,
+ "scrub": {
+  "steps": 251,
+  "p50": 16.599999994039536,
+  "p95": 18.200000017881393,
+  "max": 39.400000005960464
+ },
+ "telemetry": {
+  "fps": 60,
+  "frameP95Ms": 18,
+  "droppedFrames": 0,
+  "longTasks": 0,
+  "lcpMs": null,
+  "inpMs": null,
+  "cls": 0.002,
+  "contextLost": 0,
+  "sceneLoadMs": 230,
+  "shaderCompileMs": 4,
+  "render": {
+   "calls": 6,
+   "triangles": 54528,
+   "points": 2563,
+   "geometries": 13,
+   "textures": 2,
+   "programs": 6
+  },
+  "objects": 3
+ },
+ "jsBytes": 1461930
+}

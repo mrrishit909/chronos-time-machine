@@ -1,0 +1,1952 @@
+{
+"peak": [
+{
+"name": "British Empire",
+"areaMkm2": [
+35.5
+],
+"years": [
+1920
+]
+},
+{
+"name": "Mongol Empire",
+"areaMkm2": [
+24.0
+],
+"years": [
+1270,
+1309
+]
+},
+{
+"name": "Russian Empire",
+"areaMkm2": [
+22.8
+],
+"years": [
+1895
+]
+},
+{
+"name": "Qing dynasty",
+"areaMkm2": [
+14.7
+],
+"years": [
+1790
+]
+},
+{
+"name": "Spanish Empire",
+"areaMkm2": [
+13.7
+],
+"years": [
+1810
+]
+},
+{
+"name": "Second French colonial empire",
+"areaMkm2": [
+11.5
+],
+"years": [
+1920
+]
+},
+{
+"name": "Abbasid Caliphate",
+"areaMkm2": [
+11.1
+],
+"years": [
+750
+]
+},
+{
+"name": "Umayyad Caliphate",
+"areaMkm2": [
+11.1
+],
+"years": [
+720
+]
+},
+{
+"name": "Yuan dynasty",
+"areaMkm2": [
+11.0
+],
+"years": [
+1310
+]
+},
+{
+"name": "United States",
+"areaMkm2": [
+9.5
+],
+"years": [
+1900
+]
+},
+{
+"name": "Xiongnu Empire",
+"areaMkm2": [
+9.0
+],
+"years": [
+-176
+]
+},
+{
+"name": "Empire of Japan",
+"areaMkm2": [
+7.4
+],
+"years": [
+1942
+]
+},
+{
+"name": "Eastern Han dynasty",
+"areaMkm2": [
+6.5
+],
+"years": [
+100
+]
+},
+{
+"name": "Ming dynasty",
+"areaMkm2": [
+6.5
+],
+"years": [
+1450
+]
+},
+{
+"name": "Rashidun Caliphate",
+"areaMkm2": [
+6.4
+],
+"years": [
+655
+]
+},
+{
+"name": "First Turkic Khaganate",
+"areaMkm2": [
+6.0
+],
+"years": [
+557
+]
+},
+{
+"name": "Jochi Khanate",
+"areaMkm2": [
+6.0
+],
+"years": [
+1310
+]
+},
+{
+"name": "Western Han dynasty",
+"areaMkm2": [
+6.0
+],
+"years": [
+-50
+]
+},
+{
+"name": "Achaemenid Empire",
+"areaMkm2": [
+5.5
+],
+"years": [
+-500
+]
+},
+{
+"name": "Second Portuguese Empire",
+"areaMkm2": [
+5.5
+],
+"years": [
+1820
+]
+},
+{
+"name": "Tang dynasty",
+"areaMkm2": [
+5.4
+],
+"years": [
+715
+]
+},
+{
+"name": "Macedonian Empire",
+"areaMkm2": [
+5.2
+],
+"years": [
+-323
+]
+},
+{
+"name": "Ottoman Empire",
+"areaMkm2": [
+5.2
+],
+"years": [
+1683
+]
+},
+{
+"name": "Northern Yuan dynasty",
+"areaMkm2": [
+5.0
+],
+"years": [
+1368
+]
+},
+{
+"name": "Roman Empire",
+"areaMkm2": [
+5.0
+],
+"years": [
+117
+]
+},
+{
+"name": "Xin dynasty",
+"areaMkm2": [
+4.7
+],
+"years": [
+10
+]
+},
+{
+"name": "Tibetan Empire",
+"areaMkm2": [
+4.6
+],
+"years": [
+800
+]
+},
+{
+"name": "Xianbei state",
+"areaMkm2": [
+4.5
+],
+"years": [
+200
+]
+},
+{
+"name": "First Mexican Empire",
+"areaMkm2": [
+4.429
+],
+"years": [
+1821
+]
+},
+{
+"name": "Timurid Empire",
+"areaMkm2": [
+4.4
+],
+"years": [
+1405
+]
+},
+{
+"name": "Fatimid Caliphate",
+"areaMkm2": [
+4.1
+],
+"years": [
+969
+]
+},
+{
+"name": "Eastern Turkic Khaganate",
+"areaMkm2": [
+4.0
+],
+"years": [
+624
+]
+},
+{
+"name": "Hunnic Empire",
+"areaMkm2": [
+4.0
+],
+"years": [
+441
+]
+},
+{
+"name": "Mughal Empire",
+"areaMkm2": [
+4.0
+],
+"years": [
+1690
+]
+},
+{
+"name": "Great Seljuk Empire",
+"areaMkm2": [
+3.9
+],
+"years": [
+1080
+]
+},
+{
+"name": "Seleucid Empire",
+"areaMkm2": [
+3.9
+],
+"years": [
+-301
+]
+},
+{
+"name": "Ilkhanate",
+"areaMkm2": [
+3.75
+],
+"years": [
+1310
+]
+},
+{
+"name": "Dzungar Khanate",
+"areaMkm2": [
+3.6
+],
+"years": [
+1650
+]
+},
+{
+"name": "Chagatai Khanate",
+"areaMkm2": [
+3.5
+],
+"years": [
+1310,
+1350
+]
+},
+{
+"name": "Sasanian Empire",
+"areaMkm2": [
+3.5
+],
+"years": [
+550
+]
+},
+{
+"name": "Western Turkic Khaganate",
+"areaMkm2": [
+3.5
+],
+"years": [
+630
+]
+},
+{
+"name": "Western Xiongnu",
+"areaMkm2": [
+3.5
+],
+"years": [
+20
+]
+},
+{
+"name": "First French colonial empire",
+"areaMkm2": [
+3.4
+],
+"years": [
+1670
+]
+},
+{
+"name": "Ghaznavid Empire",
+"areaMkm2": [
+3.4
+],
+"years": [
+1029
+]
+},
+{
+"name": "Maurya Empire",
+"areaMkm2": [
+3.4,
+5.0
+],
+"years": [
+-261,
+-250
+]
+},
+{
+"name": "Delhi Sultanate",
+"areaMkm2": [
+3.2
+],
+"years": [
+1312
+]
+},
+{
+"name": "German colonial empire",
+"areaMkm2": [
+2.0,
+2.0
+],
+"years": [
+1911
+]
+},
+{
+"name": "Northern Song dynasty",
+"areaMkm2": [
+3.1
+],
+"years": [
+980
+]
+},
+{
+"name": "Uyghur Khaganate",
+"areaMkm2": [
+3.1
+],
+"years": [
+800
+]
+},
+{
+"name": "Western Jin dynasty",
+"areaMkm2": [
+3.1
+],
+"years": [
+280
+]
+},
+{
+"name": "Danish Empire",
+"areaMkm2": [
+3.0
+],
+"years": [
+1700
+]
+},
+{
+"name": "Sui dynasty",
+"areaMkm2": [
+3.0
+],
+"years": [
+589
+]
+},
+{
+"name": "Safavid Empire",
+"areaMkm2": [
+2.9
+],
+"years": [
+1630
+]
+},
+{
+"name": "Samanid Empire",
+"areaMkm2": [
+2.85
+],
+"years": [
+928
+]
+},
+{
+"name": "Eastern Jin dynasty",
+"areaMkm2": [
+2.8
+],
+"years": [
+347
+]
+},
+{
+"name": "Median Empire",
+"areaMkm2": [
+2.8
+],
+"years": [
+-585
+]
+},
+{
+"name": "Rouran Khaganate",
+"areaMkm2": [
+2.8
+],
+"years": [
+405
+]
+},
+{
+"name": "Byzantine Empire",
+"areaMkm2": [
+2.7,
+2.8
+],
+"years": [
+555,
+450
+]
+},
+{
+"name": "Indo-Scythian Kingdom",
+"areaMkm2": [
+2.6
+],
+"years": [
+20
+]
+},
+{
+"name": "Liao dynasty",
+"areaMkm2": [
+2.6
+],
+"years": [
+947
+]
+},
+{
+"name": "Greco-Bactrian Kingdom",
+"areaMkm2": [
+2.5
+],
+"years": [
+-184
+]
+},
+{
+"name": "Later Zhao",
+"areaMkm2": [
+2.5
+],
+"years": [
+329
+]
+},
+{
+"name": "Maratha Empire",
+"areaMkm2": [
+2.5
+],
+"years": [
+1760
+]
+},
+{
+"name": "Belgian colonial empire",
+"areaMkm2": [
+2.0,
+2.0
+],
+"years": [
+1939
+]
+},
+{
+"name": "Jin dynasty (1115–1234)",
+"areaMkm2": [
+2.3
+],
+"years": [
+1126
+]
+},
+{
+"name": "Khwarazmian Empire",
+"areaMkm2": [
+2.3,
+3.6
+],
+"years": [
+1210,
+1218
+]
+},
+{
+"name": "Qin dynasty",
+"areaMkm2": [
+2.3
+],
+"years": [
+-220
+]
+},
+{
+"name": "Dutch Empire",
+"areaMkm2": [
+2.1
+],
+"years": [
+1938
+]
+},
+{
+"name": "First French Empire",
+"areaMkm2": [
+2.1
+],
+"years": [
+1813
+]
+},
+{
+"name": "Kievan Rus'",
+"areaMkm2": [
+2.1
+],
+"years": [
+1000
+]
+},
+{
+"name": "Mamluk Sultanate",
+"areaMkm2": [
+2.1
+],
+"years": [
+1300,
+1400
+]
+},
+{
+"name": "Southern Song dynasty",
+"areaMkm2": [
+2.1
+],
+"years": [
+1127
+]
+},
+{
+"name": "Third Portuguese Empire",
+"areaMkm2": [
+2.1
+],
+"years": [
+1900
+]
+},
+{
+"name": "Almohad Caliphate",
+"areaMkm2": [
+2.0,
+2.3
+],
+"years": [
+1200,
+1150
+]
+},
+{
+"name": "Cao Wei",
+"areaMkm2": [
+2.0
+],
+"years": [
+263
+]
+},
+{
+"name": "Former Qin",
+"areaMkm2": [
+2.0
+],
+"years": [
+376
+]
+},
+{
+"name": "Former Zhao",
+"areaMkm2": [
+2.0
+],
+"years": [
+316
+]
+},
+{
+"name": "Ghurid dynasty",
+"areaMkm2": [
+2.0
+],
+"years": [
+1200
+]
+},
+{
+"name": "Inca Empire",
+"areaMkm2": [
+2.0
+],
+"years": [
+1527
+]
+},
+{
+"name": "Kushan Empire",
+"areaMkm2": [
+2.0,
+2.5
+],
+"years": [
+200
+]
+},
+{
+"name": "Liu Song dynasty",
+"areaMkm2": [
+2.0
+],
+"years": [
+450
+]
+},
+{
+"name": "Northern Wei",
+"areaMkm2": [
+2.0
+],
+"years": [
+450
+]
+},
+{
+"name": "Western Roman Empire",
+"areaMkm2": [
+2.0
+],
+"years": [
+395
+]
+},
+{
+"name": "Ayyubid dynasty",
+"areaMkm2": [
+1.7,
+2.0
+],
+"years": [
+1200,
+1190
+]
+},
+{
+"name": "Gupta Empire",
+"areaMkm2": [
+1.7,
+3.5
+],
+"years": [
+440,
+400
+]
+},
+{
+"name": "Hephthalite Empire",
+"areaMkm2": [
+1.7,
+4.0
+],
+"years": [
+500,
+470
+]
+},
+{
+"name": "Buyid dynasty",
+"areaMkm2": [
+1.6
+],
+"years": [
+980
+]
+},
+{
+"name": "Eastern Wu",
+"areaMkm2": [
+1.5
+],
+"years": [
+221
+]
+},
+{
+"name": "Northern Qi",
+"areaMkm2": [
+1.5
+],
+"years": [
+557
+]
+},
+{
+"name": "Northern Xiongnu",
+"areaMkm2": [
+1.5
+],
+"years": [
+60
+]
+},
+{
+"name": "Northern Zhou",
+"areaMkm2": [
+1.5
+],
+"years": [
+577
+]
+},
+{
+"name": "Neo-Assyrian Empire",
+"areaMkm2": [
+1.4
+],
+"years": [
+-670
+]
+},
+{
+"name": "Eastern Maurya Kingdom",
+"areaMkm2": [
+1.3
+],
+"years": [
+-210
+]
+},
+{
+"name": "Liang dynasty",
+"areaMkm2": [
+1.3
+],
+"years": [
+502,
+549
+]
+},
+{
+"name": "Qajar Empire",
+"areaMkm2": [
+2.0,
+2.0
+],
+"years": [
+1873
+]
+},
+{
+"name": "Kingdom of Aksum",
+"areaMkm2": [
+1.25
+],
+"years": [
+350
+]
+},
+{
+"name": "Shang dynasty",
+"areaMkm2": [
+1.25
+],
+"years": [
+-1122
+]
+},
+{
+"name": "Francia",
+"areaMkm2": [
+1.2
+],
+"years": [
+814
+]
+},
+{
+"name": "Srivijaya",
+"areaMkm2": [
+1.2
+],
+"years": [
+1200
+]
+},
+{
+"name": "Indo-Greek Kingdom",
+"areaMkm2": [
+1.1
+],
+"years": [
+-150
+]
+},
+{
+"name": "Mali Empire",
+"areaMkm2": [
+1.1
+],
+"years": [
+1380
+]
+},
+{
+"name": "Polish–Lithuanian Commonwealth",
+"areaMkm2": [
+1.1
+],
+"years": [
+1480,
+1650
+]
+},
+{
+"name": "Almoravid dynasty",
+"areaMkm2": [
+1.0
+],
+"years": [
+1120
+]
+},
+{
+"name": "Pushyabhuti dynasty",
+"areaMkm2": [
+1.0
+],
+"years": [
+625,
+648
+]
+},
+{
+"name": "Gurjara-Pratihara dynasty",
+"areaMkm2": [
+1.0
+],
+"years": [
+860
+]
+},
+{
+"name": "Holy Roman Empire",
+"areaMkm2": [
+1.0
+],
+"years": [
+1050
+]
+},
+{
+"name": "Khazar Khanate",
+"areaMkm2": [
+1.0,
+3.0
+],
+"years": [
+900,
+850
+]
+},
+{
+"name": "Khmer Empire",
+"areaMkm2": [
+1.0
+],
+"years": [
+1290
+]
+},
+{
+"name": "New Kingdom of Egypt",
+"areaMkm2": [
+1.0
+],
+"years": [
+-1450,
+-1300
+]
+},
+{
+"name": "Ptolemaic Kingdom",
+"areaMkm2": [
+1.0
+],
+"years": [
+-301
+]
+},
+{
+"name": "Qara Khitai",
+"areaMkm2": [
+1.0,
+1.5
+],
+"years": [
+1130,
+1210
+]
+},
+{
+"name": "Scythia",
+"areaMkm2": [
+1.0
+],
+"years": [
+-400
+]
+},
+{
+"name": "Shu Han",
+"areaMkm2": [
+1.0
+],
+"years": [
+221
+]
+},
+{
+"name": "Tahirid dynasty",
+"areaMkm2": [
+1.0
+],
+"years": [
+800
+]
+},
+{
+"name": "Western Xia",
+"areaMkm2": [
+1.0
+],
+"years": [
+1100
+]
+},
+{
+"name": "Swedish Empire",
+"areaMkm2": [
+0.99
+],
+"years": [
+1700
+]
+},
+{
+"name": "Kingdom of Armenia",
+"areaMkm2": [
+0.9
+],
+"years": [
+-70
+]
+},
+{
+"name": "Akkadian Empire",
+"areaMkm2": [
+0.8
+],
+"years": [
+-2250
+]
+},
+{
+"name": "Avar Khaganate",
+"areaMkm2": [
+0.8
+],
+"years": [
+600
+]
+},
+{
+"name": "Chu",
+"areaMkm2": [
+0.8
+],
+"years": [
+-300
+]
+},
+{
+"name": "Huns",
+"areaMkm2": [
+0.8
+],
+"years": [
+287
+]
+},
+{
+"name": "Songhai Empire",
+"areaMkm2": [
+0.8
+],
+"years": [
+1550
+]
+},
+{
+"name": "Hyksos",
+"areaMkm2": [
+0.65
+],
+"years": [
+-1650
+]
+},
+{
+"name": "Twenty-sixth Dynasty of Egypt",
+"areaMkm2": [
+0.65
+],
+"years": [
+-550
+]
+},
+{
+"name": "Rozvi Empire",
+"areaMkm2": [
+0.624
+],
+"years": [
+1700
+]
+},
+{
+"name": "Caliphate of Córdoba",
+"areaMkm2": [
+0.6
+],
+"years": [
+1000
+]
+},
+{
+"name": "First Portuguese Empire",
+"areaMkm2": [
+0.6
+],
+"years": [
+1580
+]
+},
+{
+"name": "Visigothic Kingdom",
+"areaMkm2": [
+0.6
+],
+"years": [
+580
+]
+},
+{
+"name": "Zhou dynasty",
+"areaMkm2": [
+0.55
+],
+"years": [
+-1100
+]
+},
+{
+"name": "Emirate of Córdoba",
+"areaMkm2": [
+0.5
+],
+"years": [
+756
+]
+},
+{
+"name": "Kosala",
+"areaMkm2": [
+0.5
+],
+"years": [
+-543
+]
+},
+{
+"name": "Lydia",
+"areaMkm2": [
+0.5
+],
+"years": [
+-585
+]
+},
+{
+"name": "Magadha",
+"areaMkm2": [
+0.5
+],
+"years": [
+-510
+]
+},
+{
+"name": "Middle Kingdom of Egypt",
+"areaMkm2": [
+0.5
+],
+"years": [
+-1850
+]
+},
+{
+"name": "Neo-Babylonian Empire",
+"areaMkm2": [
+0.5
+],
+"years": [
+-562
+]
+},
+{
+"name": "Satavahana dynasty",
+"areaMkm2": [
+0.5
+],
+"years": [
+150
+]
+},
+{
+"name": "Twenty-fifth Dynasty of Egypt",
+"areaMkm2": [
+0.5
+],
+"years": [
+-715
+]
+},
+{
+"name": "Western Satraps",
+"areaMkm2": [
+0.5
+],
+"years": [
+100
+]
+},
+{
+"name": "New Hittite Kingdom",
+"areaMkm2": [
+0.45
+],
+"years": [
+-1250,
+-1220
+]
+},
+{
+"name": "Xia dynasty",
+"areaMkm2": [
+0.45
+],
+"years": [
+-1800
+]
+},
+{
+"name": "Bulgarian Empire",
+"areaMkm2": [
+0.4
+],
+"years": [
+850
+]
+},
+{
+"name": "Kingdom of France (Middle Ages)",
+"areaMkm2": [
+0.4
+],
+"years": [
+1250
+]
+},
+{
+"name": "Middle Assyrian Empire",
+"areaMkm2": [
+0.4
+],
+"years": [
+-1080
+]
+},
+{
+"name": "Old Kingdom of Egypt",
+"areaMkm2": [
+0.4
+],
+"years": [
+-2400
+]
+},
+{
+"name": "Sokoto Caliphate",
+"areaMkm2": [
+0.4
+],
+"years": [
+1804
+]
+},
+{
+"name": "Latin Empire",
+"areaMkm2": [
+0.35
+],
+"years": [
+1204
+]
+},
+{
+"name": "Ancient Carthage",
+"areaMkm2": [
+0.3
+],
+"years": [
+-220
+]
+},
+{
+"name": "Indus Valley Civilisation",
+"areaMkm2": [
+0.3
+],
+"years": [
+-1800
+]
+},
+{
+"name": "Mitanni",
+"areaMkm2": [
+0.3
+],
+"years": [
+-1450,
+-1375
+]
+},
+{
+"name": "Ashanti Empire",
+"areaMkm2": [
+0.25
+],
+"years": [
+1820
+]
+},
+{
+"name": "First Babylonian Empire",
+"areaMkm2": [
+0.25
+],
+"years": [
+-1690
+]
+},
+{
+"name": "Aztec Empire",
+"areaMkm2": [
+0.22
+],
+"years": [
+1520
+]
+},
+{
+"name": "Elamite Empire",
+"areaMkm2": [
+0.2
+],
+"years": [
+-1160
+]
+},
+{
+"name": "Phrygia",
+"areaMkm2": [
+0.2
+],
+"years": [
+-750
+]
+},
+{
+"name": "Second Dynasty of Isin",
+"areaMkm2": [
+0.2
+],
+"years": [
+-1130
+]
+},
+{
+"name": "Urartu",
+"areaMkm2": [
+0.2
+],
+"years": [
+-800
+]
+},
+{
+"name": "Eastern Zhou",
+"areaMkm2": [
+0.15
+],
+"years": [
+-770
+]
+},
+{
+"name": "Middle Hittite Kingdom",
+"areaMkm2": [
+0.15
+],
+"years": [
+-1450
+]
+},
+{
+"name": "Old Assyrian Empire",
+"areaMkm2": [
+0.15
+],
+"years": [
+-1730
+]
+},
+{
+"name": "Old Hittite Empire",
+"areaMkm2": [
+0.15
+],
+"years": [
+-1530
+]
+},
+{
+"name": "Oyo Empire",
+"areaMkm2": [
+0.15
+],
+"years": [
+1680
+]
+},
+{
+"name": "Larsa",
+"areaMkm2": [
+0.1
+],
+"years": [
+-1750,
+-1700
+]
+},
+{
+"name": "Neo-Sumerian Empire",
+"areaMkm2": [
+0.1
+],
+"years": [
+-2000
+]
+},
+{
+"name": "Tarascan empire",
+"areaMkm2": [
+0.075
+],
+"years": [
+1450
+]
+},
+{
+"name": "Lagash",
+"areaMkm2": [
+0.05
+],
+"years": [
+-2400
+]
+},
+{
+"name": "Sumer",
+"areaMkm2": [
+0.05
+],
+"years": [
+-2400
+]
+}
+],
+"timelineAtTheTime": [
+{
+"name": "Upper Egypt",
+"areaMkm2": [
+0.1
+],
+"years": [
+-3000
+]
+},
+{
+"name": "Old Kingdom of Egypt",
+"areaMkm2": [
+0.25,
+0.4
+],
+"years": [
+-2800,
+-2400
+]
+},
+{
+"name": "Akkadian Empire",
+"areaMkm2": [
+0.2,
+0.6
+],
+"years": [
+-2300,
+-2200
+]
+},
+{
+"name": "Indus Valley Civilisation",
+"areaMkm2": [
+0.15
+],
+"years": [
+-2100
+]
+},
+{
+"name": "Middle Kingdom of Egypt",
+"areaMkm2": [
+0.2,
+0.5
+],
+"years": [
+-2000,
+-1800
+]
+},
+{
+"name": "Xia dynasty",
+"areaMkm2": [
+0.4
+],
+"years": [
+-1700
+]
+},
+{
+"name": "Hyksos",
+"areaMkm2": [
+0.65
+],
+"years": [
+-1600
+]
+},
+{
+"name": "New Kingdom of Egypt",
+"areaMkm2": [
+0.65,
+1.0
+],
+"years": [
+-1500,
+-1300
+]
+},
+{
+"name": "Shang dynasty",
+"areaMkm2": [
+0.9,
+1.1
+],
+"years": [
+-1250,
+-1150
+]
+},
+{
+"name": "New Kingdom of Egypt",
+"areaMkm2": [
+0.5,
+0.6
+],
+"years": [
+-1100,
+-1050
+]
+},
+{
+"name": "Zhou dynasty",
+"areaMkm2": [
+0.35,
+0.45
+],
+"years": [
+-1000,
+-900
+]
+},
+{
+"name": "Neo-Assyrian Empire",
+"areaMkm2": [
+0.4,
+1.4
+],
+"years": [
+-850,
+-650
+]
+},
+{
+"name": "Median Empire",
+"areaMkm2": [
+3.0
+],
+"years": [
+-600
+]
+},
+{
+"name": "Achaemenid Empire",
+"areaMkm2": [
+2.5,
+5.5
+],
+"years": [
+-550,
+-350
+]
+},
+{
+"name": "Macedonian Empire",
+"areaMkm2": [
+5.2
+],
+"years": [
+-323
+]
+},
+{
+"name": "Seleucid Empire",
+"areaMkm2": [
+4.0
+],
+"years": [
+-300
+]
+},
+{
+"name": "Maurya Empire",
+"areaMkm2": [
+3.5
+],
+"years": [
+-250
+]
+},
+{
+"name": "Han dynasty",
+"areaMkm2": [
+2.5
+],
+"years": [
+-200
+]
+},
+{
+"name": "Xiongnu",
+"areaMkm2": [
+5.7
+],
+"years": [
+-150
+]
+},
+{
+"name": "Han dynasty",
+"areaMkm2": [
+4.2,
+6.5
+],
+"years": [
+-100,
+200
+]
+},
+{
+"name": "Roman Empire",
+"areaMkm2": [
+4.4
+],
+"years": [
+250,
+350
+]
+},
+{
+"name": "Sasanian Empire",
+"areaMkm2": [
+3.5
+],
+"years": [
+400
+]
+},
+{
+"name": "Hunnic Empire",
+"areaMkm2": [
+4.0
+],
+"years": [
+450
+]
+},
+{
+"name": "Sasanian Empire",
+"areaMkm2": [
+3.5
+],
+"years": [
+500
+]
+},
+{
+"name": "Göktürk Khaganate",
+"areaMkm2": [
+3.0,
+5.2
+],
+"years": [
+550,
+600
+]
+},
+{
+"name": "Rashidun Caliphate",
+"areaMkm2": [
+5.2
+],
+"years": [
+650
+]
+},
+{
+"name": "Umayyad Caliphate",
+"areaMkm2": [
+9.0,
+11.0
+],
+"years": [
+700,
+750
+]
+},
+{
+"name": "Abbasid Caliphate",
+"areaMkm2": [
+8.3,
+11.0
+],
+"years": [
+750,
+800
+]
+},
+{
+"name": "Tibet",
+"areaMkm2": [
+2.5,
+4.7
+],
+"years": [
+850,
+950
+]
+},
+{
+"name": "Song dynasty",
+"areaMkm2": [
+3.0
+],
+"years": [
+1000
+]
+},
+{
+"name": "Seljuk Empire",
+"areaMkm2": [
+3.0,
+4.0
+],
+"years": [
+1050,
+1100
+]
+},
+{
+"name": "Tibet",
+"areaMkm2": [
+2.5
+],
+"years": [
+1150
+]
+},
+{
+"name": "Jin dynasty (1115–1234)",
+"areaMkm2": [
+2.3
+],
+"years": [
+1200
+]
+},
+{
+"name": "Mongol Empire",
+"areaMkm2": [
+18.0,
+24.0
+],
+"years": [
+1250,
+1300
+]
+},
+{
+"name": "Yuan dynasty",
+"areaMkm2": [
+11.0
+],
+"years": [
+1350
+]
+},
+{
+"name": "Timurid Empire",
+"areaMkm2": [
+4.0
+],
+"years": [
+1400
+]
+},
+{
+"name": "Ming dynasty",
+"areaMkm2": [
+4.7,
+6.5
+],
+"years": [
+1450,
+1500
+]
+},
+{
+"name": "Ottoman Empire",
+"areaMkm2": [
+4.3
+],
+"years": [
+1550
+]
+},
+{
+"name": "Tsardom of Russia",
+"areaMkm2": [
+6.0,
+12.0
+],
+"years": [
+1600,
+1700
+]
+},
+{
+"name": "Russian Empire",
+"areaMkm2": [
+14.0,
+17.0
+],
+"years": [
+1750,
+1800
+]
+},
+{
+"name": "British Empire",
+"areaMkm2": [
+23.0,
+34.0
+],
+"years": [
+1850,
+1925
+]
+},
+{
+"name": "Soviet Union",
+"areaMkm2": [
+22.5
+],
+"years": [
+1950,
+1975
+]
+}
+]
+}

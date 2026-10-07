@@ -1,0 +1,455 @@
+{{Short description|None}}
+{{Use dmy dates|date=October 2022}}
+{{distinguish| Historical urban community sizes}}
+
+This article lists the largest [[human settlement]]s in the world (by population) over time, as estimated by historians, from 7000 BC when the largest human settlement was a [[proto-city]] in the [[ancient Near East]] with a population of about 1,000–2,000 people, to the year 2000 when the largest human settlement was [[Tokyo]] with 26 million.
+
+[[Rome]], [[Jiankang]]<ref name="liu">Shufen Liu, "Jiankang and the Commercial Empire of the Southern Dynasties", in Pearce, Spiro, Ebrey eds. ''Culture and Power'', 2001:35.</ref> and [[Chang'an]] may have been the first cities to have 1,000,000 people, as early as the 1st century or as late as the 8th century. Later cities that might have reached 1 million include [[Luoyang]], [[Kaifeng]], [[Hangzhou]], [[Beijing]] and [[Edo]]. There is a wide agreement that [[London]] was the first city to reach 2 million and [[New York City|New York]] was the first to reach 10 million.
+
+The [[Greater Tokyo Area]] was the most populous [[metropolitan area]] in the world from 1955 to 2025, with more than 37.393&nbsp;million residents as of 2020.<ref name="UN-World-Cities-2018">{{cite web |title=The World's Cities in 2018 |url=https://www.un.org/en/development/desa/population/publications/pdf/urbanization/the_worlds_cities_in_2018_data_booklet.pdf |access-date=May 5, 2020 |website=[[United Nations]] |archive-date=31 August 2021 |archive-url=https://web.archive.org/web/20210831183632/https://www.un.org/en/development/desa/population/publications/pdf/urbanization/the_worlds_cities_in_2018_data_booklet.pdf |url-status=live }}</ref> [[Jakarta]], Indonesia, overtook Tokyo in 2025, partly due to Tokyo's shrinking population.<ref>{{Cite web |url=https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_wup2025_summary_of_results.pdf |year=2025 |work=United Nations |location=New York |title=World Urbanization Prospects 2025 |access-date=20 November 2025 |url-status=live }}</ref>
+
+As disagreements between the sources show, any of the pre-19th century figures are uncertain, especially in ancient times. Estimating population sizes before [[Census#History of censuses|census]]es were conducted is a difficult task.<ref>{{citation|last=Rosenberg|first=Matt|title=Largest Cities Throughout History|url=https://www.thoughtco.com/largest-cities-throughout-history-4068071|website=[[ThoughtCo]]|date=November 4, 2019|access-date=December 28, 2020|archive-date=18 August 2016|archive-url=https://web.archive.org/web/20160818124242/http://geography.about.com/library/weekly/aa011201a.htm|url-status=live}}</ref>
+
+== List of the most populous human settlements over time ==
+The following table lists the most populous human settlements by estimated population at specified points in history according to three sources: [[Ian Morris (historian)|Ian Morris]], [[George Modelski]] and [[Tertius Chandler]]. City names are in bold where all three sources agree. It shows the evolution of the largest settlement from [[proto-city]] to [[city]] to [[urban area]] to [[metropolitan area]].
+{{sticky}}
+{| class="wikitable sortable sticky-header"
+|-
+!scope="col" rowspan="2" | Year
+!colspan=3|Morris (2010)<ref name="Morris">(a) {{Cite web |last=Morris |first=Ian |author-link=Ian Morris (historian) |date=October 2010 |title=Social Development |url=http://www.ianmorris.org/docs/social-development.pdf |url-status=dead |archive-url=https://web.archive.org/web/20110726164950/http://www.ianmorris.org/docs/social-development.pdf |archive-date=26 July 2011 |website=Ian Morris}} This contains supporting materials for the following book: (b) {{Cite book |last=Morris |first=Ian |title=Why the West Rules—For Now |title-link=Why the West Rules—For Now |publisher=Farrar, Straus and Giroux |year=2010 |isbn=978-0-374-29002-3 |location=New York |author-link=Ian Morris (historian)}}</ref>
+!colspan=3|Modelski (2003)<ref name="Modelski">{{Cite book |last=Modelski |first=George |title=World Cities: -3000 to 2000 |publisher=Faros2000 |year=2003 |isbn=0-9676230-1-4 |location=Washington DC |author-link=George Modelski}} Figures in main tables are preferentially cited. Part of former estimates can be read at {{Cite web |last=Modelski |first=George |author-link=George Modelski |date=12 January 2008 |title=The Evolutionary World Politics Homepage |url=http://faculty.washington.edu/modelski/ |url-status=dead |archive-url=https://web.archive.org/web/20081228052839/http://faculty.washington.edu/modelski/ |archive-date=28 December 2008 |website=The Evolutionary World Politics Homepage}}</ref>
+!colspan=3|Chandler (1987)<ref name="Chandler">{{Cite book |last=Chandler |first=Tertius |title=Four Thousand Years of Urban Growth: An Historical Census |publisher=Edwin Mellen Press |year=1987 |isbn=0-88946-207-0 |location=Lewiston, New York |author-link=Tertius Chandler}} Chandler defines a city as a continuously built-up area (urban) with suburbs but without farmland inside the municipality. Figures in main tables are preferentially cited. Part of Chandler's estimates are summarized or modified at: (a) {{Cite web |last=Chase-Dunn |first=Christopher |title=Polities and Settlements Research Working Group |url=https://irows.ucr.edu/research/citemp/citemtoc.htm |website=The Institute for Research on World-Systems |access-date=14 October 2022 |archive-date=24 April 2022 |archive-url=https://web.archive.org/web/20220424173719/https://irows.ucr.edu/research/citemp/citemtoc.htm |url-status=live }} (b) {{Cite web |last=Rosenberg |first=Matt |date=4 November 2019 |title=Largest Cities Throughout History: Determining population prior to census-taking was no easy task |url=https://www.thoughtco.com/largest-cities-throughout-history-4068071 |website=ThoughtCo |access-date=28 December 2020 |archive-date=18 August 2016 |archive-url=https://web.archive.org/web/20160818124242/http://geography.about.com/library/weekly/aa011201a.htm |url-status=live }} (c) {{Cite web |title=Populations of Largest Cities in PMNs from 2000BCE to 1988AD |url=http://www.etext.org/Politics/World.Systems/datasets/citypop/civilizations/citypops_2000BCE-1988AD |archive-url=https://web.archive.org/web/20080211233018/http://www.etext.org/Politics/World.Systems/datasets/citypop/civilizations/citypops_2000BCE-1988CE |archive-date=11 February 2008 |website=Etext Archives }}</ref>
+|-
+!Population
+!Name
+!Present<br>location
+!Population
+!Name
+!Present<br>location
+!Population
+!Name
+!Present<br>location
+|- style="border-top:2px solid gray;"
+| rowspan=3 | BC-7000|| rowspan="3" style="text-align:right;" | <ref>The date that the population of Beidha, Basta and Çatalhöyük is estimated to be 1,000 is given as 7500 BCE in Morris's published text (p. 632).</ref> 1,000||[[Beidha (archaeological site)|Beidha]]||[[Jordan]]|| rowspan="3" style="text-align:right;"|<ref name="Define">Suggested to be the largest cities in Modelski's text, but not given constantly prior to 3700 BCE (p. 3, p. 17, and p. 20). No entry is suggested for the [[TellHalaf|Halafian]] and [[Ubaid period|Ubaid]] periods.</ref> 1,000–2,000|| rowspan="3" |[[Jericho]]||rowspan=3|[[Palestine]]|| rowspan="3" | || rowspan="3" | || rowspan="3" |
+|-
+||[[Basta (archaeological site)|Basta]]<ref>A [[Pre-Pottery Neolithic B]] settlement located ca. 25 km north of [[Petra]].</ref>||Jordan
+|-
+||[[Çatalhöyük]]||[[Turkey]]
+|- style="border-top:2px solid gray;"
+||BC 6500|| ||||||align=right|<ref name=Define/><ref>The rough year that Çatalhöyük was supposed to be the largest is not given in Modelski's text which cites [[Ian Hodder]]'s report (p. 3 and p. 17). The year 6500 BCE is based on the recent report by Hodder (''Inhabiting Çatalhöyük: Reports from the 1995–99 Seasons (Çatalhöyük Research Project)'', Cambridge, UK: McDonald Institute for Archaeological Research, 2005.) where less inhabitants (1,500 to 2,000) are suggested by Craig Cessford (pp. 323–326).</ref> 5,000–10,000||Çatalhöyük||Turkey||||||
+|-
+||BC 6000|| style="text-align:right;" |<ref>The date that the population of Çatalhöyük is estimated to be 3,000 is given as 6500 BCE in Morris's published text (p. 632).</ref> 3,000||Çatalhöyük||Turkey||||||||||||
+|- style="border-top:2px solid gray;"
+|rowspan=2|BC 4000|| rowspan="2" style="text-align:right;" |5,000||[[Uruk]]||[[Iraq]]|| style="text-align:right;" rowspan="2"|<ref name=Define/> 4,000||rowspan=2|[[Eridu]]||rowspan=2|[[Iraq]]||rowspan=2| || rowspan="2" | || rowspan="2" |
+|-
+||[[Tell Brak]]||Syria
+|- style="border-top:2px solid gray;"
+||BC 3800<br/>to 3700 
+| ||||||align=right|<ref name=Tripilya>Suggested to be housing up to 10,000 people in Modelski's text (pp. 24–25), but only Eridu is listed as the largest city in Table 2 (a) (p. 22). The estimate is based on the author's personal communication with Mikhail Videiko, Institute of Archaeology, Kiev, October 2002 (p. 75). The previous estimates by S. I. Kruts for Maydanets and Talianki are 8,000 (1,575 housed within 270 ha) and 14,000 (2,700 houses within 450 ha), respectively (Pitskhelauri, K. N., and Chernykh, E. N. Eds., ''Kavkaz v sisteme paleometallicheskikh kultur Evrazii'', Metsniereba, Tbilisi, 1989, pp. 146–156.).</ref> < 10,000||[[Dobrovody]]||[[Ukraine]]||||||
+|-
+||BC 3700|| ||||||align=right|6,000–10,000||Eridu||Iraq||||||
+|-
+|rowspan=2|BC 3600<br/>to 3500 
+| rowspan="2" | || rowspan="2" | || rowspan="2" | || align="right" |<ref name=Tripilya/> < 10,000||[[Maydanets]]||Ukraine||rowspan=2| || rowspan="2" | || rowspan="2" |
+|-
+|align=right|<ref name=Tripilya/> < 10,000||[[Talianki (archaeological site)|Talianki]]||Ukraine
+|-
+|BC 3500|| style="text-align:right;" | || || || style="text-align:right;"|14,000||[[Uruk]]||Iraq|| || ||
+|-
+||BC 3300|| ||||||align=right|40,000||Uruk||Iraq||||||
+|-
+||BC 3200|| ||||||||||||align=right|20,000||[[Abydos, Egypt|Abydos]]||Egypt
+|-
+||BC 3100|| ||||||||||||align=right|20,000||[[Memphis, Egypt|Memphis]]||Egypt
+|-
+||BC 3000|| style="text-align:right;" |<ref>Suggested to be more than 45,000 in Morris's published text (p. 632).</ref> 45,000||Uruk||Iraq||align=right|40,000||Uruk||Iraq||align=right|30,000||Memphis||Egypt
+|- style="border-top:2px solid gray;"
+||BC 2800|| ||||||align=right|80,000||Uruk||Iraq||||Memphis||Egypt
+|-
+|rowspan=2|BC 2500|| rowspan="2" style="text-align:right;" | || rowspan="2" | || rowspan="2" style="text-align:right;"| || style="text-align:right;"|<ref name=Nippur>According to Modelski's list of world's largest cities (p. 218), Nippur shares the top with Lagash with 60,000 inhabitants in 2500 BCE, though Table 2 (b) suggests that the population of Nippur is 20,000, the value of which is even lower than those estimated for Mari (50,000); Uruk and Umma (40,000); Memphis, [[Ebla]], [[Urkesh]], and [[Shuruppak]] (30,000) (p. 28).</ref> 60,000||[[Lagash]]<ref name=Lagash>Girsu (Telloh), the later capital of the state of Lagash, was situated 25 km NW of Lagash (Tell al Hiba), though both sites are frequently referred as Lagash.</ref>||Iraq||rowspan=2| || rowspan="2" |Memphis||rowspan=2|Egypt
+|-
+|align=right|<ref name=Nippur/> 20,000||[[Nippur]]||Iraq
+|-
+|rowspan=4|BC 2400|| rowspan="4" | || rowspan="4" | || rowspan="4" | || align="right" |<ref name=Mari1>According to Modelski's list of world's largest cities (p. 218), Girsu shares the top with Mari with 50,000 inhabitants, though Table 2 (b) suggests that the population of Girsu as well as Umma and Mohenjo-daro is 40,000 (p. 28).</ref> 50,000||[[Mari, Syria|Mari]]||Syria||rowspan=4| || rowspan="4" |Memphis||rowspan=4|Egypt
+|-
+| rowspan="3" style="text-align:right;"|<ref name=Mari1/> 40,000||[[Umma]]||Iraq
+|-
+||[[Girsu]]<ref name=Lagash/>||Iraq
+|-
+||[[Mohenjo-daro]]||[[Pakistan]] 
+|-
+|rowspan=2|BC 2300|| rowspan="2" | || rowspan="2" | || rowspan="2" | || align="right" |<ref name=Mari2>According to Modelski's list of world's largest cities (p. 218), the population of Girsu for 2300 BCE is estimated as 50,000, which is less than that appears in Table 2 (b) and is the same value with that estimated for Mari (p. 28).</ref> 80,000||Girsu||Iraq||rowspan=2| || rowspan="2" |Memphis||rowspan=2|Egypt
+|-
+|align=right|<ref name=Mari2/> 50,000||Mari||Syria
+|-
+|BC 2250|| style="text-align:right;" | || || || || || || style="text-align:right;" |> 30,000||[[Memphis, Egypt|Memphis]]||Egypt
+|-
+||BC 2240|| || || || || || || ||[[Akkad (city)|Akkad]]<ref name="Akkad">Location uncertain. Maybe west of [[Sippar]].</ref>||Iraq
+|-
+||BC 2200|| ||||||align=right|50,000||Girsu||Iraq||||Akkad||Iraq
+|-
+||BC 2100|| ||||||align=right|100,000||[[Ur]]||Iraq||||Akkad||Iraq
+|-
+||BC 2075|| ||||||||||||align=right|50,000||Girsu<ref name=Lagash/>||Iraq
+|-
+||BC 2059|| ||||||||||||||Girsu||Iraq
+|-
+||BC 2030|| ||||||||||||||Ur||Iraq
+|-
+|rowspan=3|BC 2000|| rowspan="3" style="text-align:right;" |60,000|| rowspan="3" |Memphis||rowspan=3|Egypt|| rowspan="3" style="text-align:right;"|<ref>Modelski's list of world's largest cities (p. 218) excludes Girsu for 2000 BCE, though Table 2 (b) lists Girsu with 40,000 inhabitants (p. 28), sharing the top with Isin and Larsa.</ref> 40,000||[[Isin]]||Iraq|| rowspan="3" style="text-align:right;"|65,000||rowspan=3|Ur||rowspan=3|Iraq
+|-
+||[[Larsa]]||Iraq
+|-
+||Girsu||Iraq
+|- style="border-top:2px solid gray;"
+||BC 1991|| ||||||||||||||Ur||Iraq
+|-
+||BC 1980|| ||||||||||||||[[Thebes, Egypt|Thebes]]||Egypt
+|-
+|rowspan=2|BC 1900|| rowspan="2" | || rowspan="2" | || rowspan="2" | || rowspan="2" style="text-align:right;" |40,000||Isin||Iraq||rowspan=2| || rowspan="2" |Thebes||rowspan=2|Egypt
+|-
+||Larsa||Iraq
+|-
+|BC 1800|| || || || style="text-align:right;" |60,000||Mari||Syria||align=right|> 25,000||Thebes||Egypt
+|-
+||BC 1770|| ||||||||||||align=right|60,000||[[Babylon]]||Iraq
+|-
+||BC 1700|| ||||||align=right|60,000||Babylon||Iraq||||Babylon||Iraq
+|-
+||BC 1670|| ||||||||||||||[[Avaris]]<ref name=Avaris>The palace of Pi-Ramses (Qantir) was founded 2 km NE of Avaris (or Hawaret, Tell el-Dab'a), the residential area of which overlaps.</ref>||Egypt
+|-
+||BC 1650|| ||||||||||||align=right|<ref name=100,000>When the city first passed 100,000, suggested by Richard Forstall (pp. 541–542).</ref> 100,000||Avaris||Egypt
+|-
+||BC 1600|| ||||||align=right|50,000–100,000||Avaris<ref name=Avaris/>||Egypt||align=right|100,000||Avaris||Egypt
+|-
+||BC 1595|| ||||||||||||||Avaris||Egypt
+|-
+||BC 1580|| ||||||||||||||Avaris||Egypt
+|-
+||BC 1557|| ||||||||||||||Memphis||Egypt
+|-
+|rowspan=2|BC 1500|| rowspan="2" style="text-align:right;" |75,000||Uruk||Iraq|| rowspan="2" style="text-align:right;"|60,000||rowspan=2|Thebes||rowspan=2|Egypt||rowspan=2| || rowspan="2" |Memphis||rowspan=2|Egypt
+|-
+||Thebes||Egypt
+|-
+||BC 1400|| style="text-align:right;" | || || || style="text-align:right;"|80,000||'''Thebes'''||Egypt||||'''Thebes'''||Egypt
+|-
+||BC 1375|| ||||||||||||align=right|<ref name=100,000/> 100,000||Thebes||Egypt
+|-
+||BC 1360|| ||||||||||||align=right|80,000||Thebes||Egypt
+|-
+||BC 1350|| ||||||||||||||Thebes||Egypt
+|-
+||BC 1300|| style="text-align:right;" | || || || style="text-align:right;"|-||[[Yinxu]]<br>([[Anyang]])||[[China]]||||Thebes||Egypt
+|-
+||BC 1205|| ||||||||||||||Memphis<ref name=Memphis>According to Chandler's list of the largest cities (pp. 523–527), Thebes was the largest for 1400–668 BCE, but Memphis was also supposed to be somewhat larger during 1205–1188 (p. 94, p. 460).</ref>||Egypt
+|-
+|rowspan=2|BC 1200|| rowspan="2" style="text-align:right;" |80,000||Babylon||Iraq|| rowspan="2" style="text-align:right;"|160,000||rowspan=2|[[Pi-Ramesses|Pi-Ramses]]<ref name=Avaris/>||rowspan=2|Egypt|| rowspan="2" style="text-align:right;"|<ref name=Memphis/> 50,000||rowspan=2|Memphis||rowspan=2|Egypt
+|-
+||Thebes||Egypt
+|-
+||BC 1188|| ||||||||||||||Thebes||Egypt
+|-
+||BC 1184|| ||||||||||||align=right|120,000||Thebes||Egypt
+|-
+|BC 1100|| style="text-align:right;" | || || || style="text-align:right;"|120,000||Pi-Ramses||Egypt|| ||Thebes||Egypt
+|-
+| rowspan="4" |BC 1000|| rowspan="4" style="text-align:right;" |35,000|| rowspan="4" |[[Qishan County|Qiyi]] (Qi)|| rowspan="4" |China|| style="text-align:right;"|<ref name=Haojing>Modelski's list of the world's largest cities treats Thebes and Haojing as the top cities with 100,000 inhabitants (p. 218), though the same list on the next page (p. 219) as well as Table 2 (c) place the population of Thebes at 120,000, while that for Haojing as well as Memphis and Babylon at 100,000 (pp. 33–34).</ref> 120,000||Thebes||Egypt||align=right|<ref name=Luoyang>Chandler listed Thebes, Haojing, and Chengzhou (Luoyang) as the largest, second-largest, and third-largest cities (p. 460), though Luoyang is supposed to pass 100,000 in 1000 BCE (p. 541).</ref> > 50,000||Thebes||Egypt
+|-
+| rowspan="3" style="text-align:right;"|<ref name="Haojing" /> 100,000||[[Haojing]]<br>(Xi'an)<ref name="Xian">Haojing, which formed the capital of [[Western Zhou]] together with [[Fenghao]], was located 15 km SW of Chang'an, the capital of [[Tang dynasty]] as well as the present center of Xi'an. [[Han dynasty|Han]] capital was located 5 km NW of the center of modern Xi'an. All these sites are now within the [[sub-provincial city]] of Xi'an.</ref>||China|| style="text-align:right;"|<ref name="Luoyang" /> > 50,000||Haojing<br>(Xi'an)<ref name="Xian" />||China
+|-
+|Memphis||Egypt||align=right|<ref name=Luoyang/> 50,000||rowspan=2|[[Luoyang|Chengzhou]]<br>(Luoyang)<ref name="Luoyang2">Chengzhou was founded on the east side of the Luo river with Wangzheng on the west side. Both cities were later annexed to form Luoyi (Luoyang), the center of which has often shifted.</ref>|| rowspan="2" |China
+|-
+||Babylon||Iraq||align=right|<ref name=100,000/> 100,000
+|- style="border-top:2px solid gray;"
+||BC 900|| style="text-align:right;" | || || || style="text-align:right;"|120,000||Haojing||China||||Thebes||Egypt
+|-
+|BC 800|| style="text-align:right;" |75,000||[[Nimrud|Nimrud/Kalhu]]<ref>{{cite book |last=Morris |first=Ian |title=Social Development |publisher=Stanford University |date=October 2010 |pages=109, 115}}</ref>||Iraq || style="text-align:right;"|125,000||Haojing||China||align=right|> 50,000||Thebes||Egypt
+|-
+|rowspan=6|BC 700|| rowspan="6" style="text-align:right;" | || rowspan="6" | || rowspan="6" | || rowspan="6" style="text-align:right;"|100,000||Thebes||Egypt||rowspan=6| || rowspan="6" |Thebes||rowspan=6|Egypt
+|-
+|Memphis||Egypt
+|-
+|[[Nineveh]]||Iraq
+|-
+|Babylon<ref>According to Modelski's list of world's largest cities (p. 219), the population of Babylon for 700 BCE is estimated as 120,000, which makes Babylon the only city to appear as the largest, while Table 8 (a) shows that Babylon has 100,000 inhabitants in 700 BCE (p. 55).</ref>||Iraq
+|-
+|[[Luoyang|Luoyi]]<br>(Luoyang)<ref name=Luoyang2/>||China
+|-
+|[[Ancient Linzi|Linzi]]||China
+|-
+||BC 668|| ||||||||||||align=right|<ref name=100,000/> 100,000||Nineveh||Iraq
+|-
+||BC 650|| ||||||||||||align=right|120,000||Nineveh||Iraq
+|-
+||BC 612|| ||||||||||||||Babylon||Iraq
+|-
+|rowspan=2|BC 600|| rowspan="2" style="text-align:right;" | || rowspan="2" | || rowspan="2" | || rowspan="2" style="text-align:right;"|200,000||'''Babylon'''||Iraq|| rowspan="2" style="text-align:right;"|<ref name=100,000/> 100,000||rowspan=2|'''Babylon'''||rowspan=2|Iraq
+|-
+||Luoyi||China
+|-
+||BC 562|| ||||||||||||align=right|200,000||Babylon||Iraq
+|-
+|rowspan=3|BC 500|| rowspan="3" style="text-align:right;" |150,000||rowspan=3|'''Babylon'''||rowspan=3|Iraq|| rowspan="3" style="text-align:right;"|<ref>Modelski's list of world's largest cities (p. 219) excludes Linzi for 500 BCE, though Table 5 (a) lists Linzi with 200,000 inhabitants (p. 41).</ref> 200,000||'''Babylon'''||Iraq||rowspan=3| || rowspan="3" |'''Babylon'''||rowspan=3|Iraq
+|-
+|Luoyi||China
+|-
+|Linzi||China
+|-
+||BC 479|| ||||||||||||||Babylon||Iraq
+|-
+||BC 460|| ||||||||||||||Babylon||Iraq
+|-
+||BC 440|| ||||||||||||||Babylon||Iraq
+|-
+||BC 430|| ||||||||||||align=right|200,000||Babylon||Iraq
+|-
+||BC 400|| style="text-align:right;" | || || || style="text-align:right;"|320,000||[[Xiadu]]||China||||Babylon||Iraq
+|-
+||BC 320|| ||||||||||||align=right|> 300,000||[[Alexandria]]||Egypt
+|-
+|BC 300|| style="text-align:right;" | || || || style="text-align:right;"|500,000||[[Carthage]]||[[Tunisia]]|| ||[[Pataliputra]]<br>([[Patna]])||India
+|-
+||BC 220|| ||||||||||||||Pataliputra||India
+|-
+||BC 206|| ||||||||||||||Pataliputra||India
+|-
+|rowspan=2|BC 200|| rowspan="2" style="text-align:right;" |300,000||rowspan=2|Alexandria||rowspan=2|Egypt|| rowspan="2" style="text-align:right;"|600,000||rowspan=2|Alexandria||rowspan=2|Egypt||align=right|<ref name=Pataliputra>According to Chandler's list of the largest cities (pp. 523–527), Pataliputra was the largest for 300 to 195 BCE, but Chang'an is listed as the largest already in 200 BCE (p. 462).</ref> 350,000||Pataliputra||India
+|-
+|align=right|400,000||[[Chang'an]]<br>(Xi'an)<ref name=Xian/><ref name=Pataliputra/>||China
+|-
+||BC 195 || ||||||||||||||Chang'an||China
+|-
+||BC 190|| ||||||||||||||Chang'an||China
+|-
+||BC 170|| ||||||||||||||Chang'an||China
+|-
+||BC 160|| ||||||||||||||Chang'an||China
+|-
+|BC 100|| style="text-align:right;" | || || || style="text-align:right;"|1,000,000||Alexandria||Egypt|| ||Chang'an||China
+|-
+||BC 25|| ||||||||||||||[[Rome]]||Italy
+|- style="border-top:2px solid;"
+||AD 1|| style="text-align:right;" |1,000,000||'''Rome'''||Italy||align=right|800,000||'''Rome'''||Italy||||'''Rome'''||Italy
+|- style="border-top:2px solid gray;"
+||AD 100|| align="right" | || || || style="text-align:right;"|1,000,000||'''Rome'''||Italy||align=right|450,000||'''Rome'''||Italy
+|-
+||180|| ||||||||||||align=right|600,000||Rome||Italy
+|- style="border-top:2px solid gray;"
+||200|| align="right" |800,000||'''Rome'''||Italy||align=right|1,200,000||'''Rome'''||Italy||||'''Rome'''||Italy
+|-
+||280|| ||||||||||||align=right|500,000||Rome||Italy
+|- style="border-top:2px solid gray;"
+||300|| align="right" | || || || style="text-align:right;"|1,000,000||'''Rome'''||Italy||||'''Rome'''||Italy
+|-
+||340|| ||||||||||||||[[Constantinople]]||Turkey
+|-
+||350|| ||||||||||||||Constantinople||Turkey
+|-
+||361|| ||||||||||||align=right|300,000||Constantinople||Turkey
+|- style="border-top:2px solid gray;"
+||400|| align="right" |500,000||Rome||Italy||align=right|800,000||Rome||Italy||||Constantinople||Turkey
+|-
+||410|| ||||||||||||||Constantinople||Turkey
+|-
+||450|| ||||||||||||||Constantinople||Turkey
+|- style="border-top:2px solid gray;"
+|rowspan=3|500|| rowspan="3" style="text-align:right;" | || rowspan="3" | || rowspan="3" | || rowspan="3" style="text-align:right;"|500,000||'''Constantinople'''||Turkey|| rowspan="3" style="text-align:right;"|400,000||rowspan=3|'''Constantinople'''||rowspan=3|Turkey
+|-
+|[[Jiankang]]<br>([[Nanjing]])<ref name=Nanjing>Based on historical documents, in [[Liang dynasty|Southern Liang dynasty]], Jiankang ([[Nanjing]]) had 280,000 registered households, and assuming an average Nanjing household had about 5.1 people at that time, the city had more than 1.4 million residents. (Shufen Liu, "Jiankang and the Commercial Empire of the Southern Dynasties", in Pearce, Spiro, Ebrey eds. Culture and Power, 2001:35.)</ref>||China 
+|-
+|Luoyang<ref name=Luoyang2/>||China
+|-
+||570|| ||||||||||||||[[Ctesiphon]]<ref name="Seleucia">[[Seleucia]] was founded on the right bank of [[Tigris]] opposite to Ctesiphon. Figures for Seleucia include the population of Ctesiphon as a suburb during the [[Seleucid Empire|Seleucid]] era and ''vice versa'' during the [[Sassanid Empire|Sassanid]] era.</ref>||Iraq
+|-
+||575|| ||||||||||||align=right|500,000||Ctesiphon||Iraq
+|- style="border-top:2px solid gray;"
+||600|| align="right" |<ref>The population of Daxing (Chang'an) in AD 600 is estimated at 250,000 in Morris's published text (p. 632), while the supporting material describes 600,000.</ref> 600,000||Daxing<br>(Chang'an)<ref name=Xian/>||China||align=right|600,000||Constantinople||Turkey||align=right|500,000||Ctesiphon||Iraq
+|-
+||622|| ||||||||||||align=right|500,000||Ctesiphon||Iraq
+|-
+||637|| ||||||||||||align=right|400,000||Chang'an<ref name=Xian/>||China
+|-
+||650|| ||||||||||||||Chang'an||China
+|- style="border-top:2px solid gray;"
+||700|| align="right" | || || || style="text-align:right;"|1,000,000||'''Chang'an'''<ref name=Xian/>||China||align=right|800,000||'''Chang'an'''||China
+|-
+||750|| ||||||||||||align=right|800,000||Chang'an||China
+|-
+||775|| ||||||||||||align=right|600,000||[[Baghdad]]||Iraq
+|- style="border-top:2px solid gray;"
+||800|| align="right" |1,000,000|||Chang'an|||China||align=right|800,000|||Chang'an|||China||align=right|700,000|||Baghdad|||Iraq
+|-
+||833|| ||||||||||||align=right|900,000||Baghdad||Iraq
+|- style="border-top:2px solid gray;"
+||900|| align="right" |<ref name=Morris/> 750,000||Chang'an||China||align=right|900,000||Baghdad||Iraq||align=right|900,000||Baghdad||Iraq
+|-
+||925|| ||||||||||||align=right|1,100,000||Baghdad||Iraq
+|-
+||932|| ||||||||||||align=right|1,100,000||Baghdad||Iraq
+|-
+||935|| ||||||||||||align=right|350,000||[[Córdoba, Spain|Cordoba]]||[[Spain]]
+|- style="border-top:2px solid gray;"
+||1000|| align="right" |1,000,000||[[Kaifeng]]||China||align=right|<ref>Modelski's list of world's largest cities (p. 219) estimates the population of Baghdad for AD 1000 as 1,500,000, which is much higher than the value listed in Table 8 (b) (1,200,000 inhabitants) (p. 55).</ref> 1,200,000||Baghdad||Iraq||align=right|350,000||Cordoba||Spain
+|-
+||1013|| ||||||||||||align=right|400,000||Kaifeng||China
+|-
+||1050|| ||||||||||||align=right|400,000||Kaifeng||China
+|-
+||1071|| ||||||||||||align=right|400,000||Kaifeng||China
+|- style="border-top:2px solid gray;"
+||1100|| align="right" | || || || style="text-align:right;"|1,200,000||Baghdad||Iraq||align=right|442,000||Kaifeng||China
+|-
+||1102|| ||||||||||||align=right|442,000||Kaifeng||China
+|-
+||1126|| ||||||||||||align=right|420,000||Kaifeng||China
+|-
+||1127|| ||||||||||||align=right|200,000||Constantinople||Turkey
+|-
+||1145|| ||||||||||||align=right|200,000||[[Merv]]||[[Turkmenistan]]
+|-
+||1150|| ||||||||||||align=right|200,000||Merv||Turkmenistan
+|-
+||1153|| ||||||||||||align=right|200,000||Constantinople||Turkey
+|-
+||1160|| ||||||||||||align=right|200,000||Constantinople||Turkey
+|-
+||1170|| ||||||||||||align=right|200,000||[[Fez, Morocco|Fez]]||Morocco
+|-
+||1180|| ||||||||||||align=right|200,000||[[Hangzhou]]||China
+|- style="border-top:2px solid gray;"
+|rowspan=3|1200|| rowspan="3" style="text-align:right;" |<ref>The population of Hangzhou in AD 1200 is estimated at 800,000 in Morris's published text (p. 632), while the supporting material describes 1,000,000.</ref> 1,000,000||rowspan=3|'''Hangzhou'''||rowspan=3|China|| rowspan="3" style="text-align:right;"|1,000,000||Baghdad||Iraq|| rowspan="3" style="text-align:right;"|255,000||rowspan=3|'''Hangzhou'''||rowspan=3|China
+|-
+||'''Hangzhou'''||China
+|-
+||Kaifeng||China
+|-
+||1210|| ||||||||||||align=right|260,000||Hangzhou||China
+|-
+||1250|| ||||||||||||align=right|320,000||Hangzhou||China
+|-
+||1273|| ||||||||||||align=right|432,000||Hangzhou||China
+|- style="border-top:2px solid gray;"
+||1300|| align="right" | || || || style="text-align:right;"|1,500,000||'''Hangzhou'''||China||align=right|432,000||'''Hangzhou'''||China
+|-
+||1315|| ||||||||||||align=right|432,000||[[Cairo]]||Egypt
+|-
+||1325|| ||||||||||||align=right|500,000||Cairo||Egypt
+|-
+||1348|| ||||||||||||align=right|432,000||Hangzhou||China
+|-
+||1350|| ||||||||||||align=right|432,000||Hangzhou||China
+|-
+||1358|| ||||||||||||||[[Jiankang]]<br>([[Nanjing]])||China
+|-
+||1391|| ||||||||||||align=right|473,000||[[Yingtian (Nanjing)|Yingtian]]<br>([[Nanjing]])||China
+|- style="border-top:2px solid gray;"
+||1400|| align="right" |500,000||'''Yingtian'''<br>(Nanjing)||China||align=right|1,000,000||'''Yingtian'''<br>(Nanjing)||China||align=right|487,000||'''Yingtian'''||China
+|-
+||1420|| ||||||||||||||Yingtian||China
+|-
+||1425|| ||||||||||||||[[Beijing]]||China
+|-
+||1450|| ||||||||||||align=right|600,000||Beijing||China
+|-
+||1492|| ||||||||||||align=right|669,000||Beijing||China
+|- style="border-top:2px solid gray;"
+||1500|| align="right" |600,000||'''Beijing'''||China||align=right|1,000,000||'''Beijing'''||China||align=right|672,000||'''Beijing'''||China
+|-
+||1550|| ||||||||||||align=right|690,000||Beijing||China
+|-
+||1575|| ||||||||||||align=right|706,000||Beijing||China
+|-
+||1579|| ||||||||||||align=right|706,000||Beijing||China
+|- style="border-top:2px solid gray;"
+||1600|| align="right" |700,000||'''Beijing'''||China||align=right|1,000,000||'''Beijing'''||China||align=right|706,000||'''Beijing'''||China
+|-
+||1635|| ||||||||||||||Beijing||China
+|-
+||1637|| ||||||||||||||Beijing||China
+|-
+||1650|| ||||||||||||align=right|700,000||Constantinople<ref name="Istanbul">Includes [[Üsküdar]] in [[Anatolia|Asia Minor]] as a suburb.</ref>||Turkey
+|-
+||1670|| ||||||||||||||Constantinople||Turkey
+|-
+||1675|| ||||||||||||align=right|750,000||Constantinople||Turkey
+|-
+||1684|| ||||||||||||||Constantinople||Turkey
+|-
+||1685|| ||||||||||||||Constantinople||Turkey
+|-
+||1690|| ||||||||||||align=right|700–800,000||Constantinople||Turkey
+|- style="border-top:2px solid gray;"
+||1700|| align="right" |650,000|||Beijing|||China||align=right|1,000,000|||[[Ayutthaya (city)|Ayutthaya]]|||[[Thailand]]||align=right|700,000|||Constantinople|||Turkey
+|-
+||1710|| ||||||||||||||Beijing||China
+|-
+||1720|| ||[[Edo]]<ref>According to Morris (p. 483), Edo grew into the world's biggest city by 1720, but the estimated population for Edo is not given.</ref>||[[Japan]]||||||||||Beijing||China
+|-
+||1750|| ||||||||||||align=right|900,000||Beijing||China
+|-
+||1775|| ||||||||||||align=right|1,000,000||Beijing||China
+|- style="border-top:2px solid gray;"
+||1800|| align="right" |1,100,000||'''Beijing'''||China||align=right|1,100,000||'''Beijing'''||China||align=right|1,100,000||'''Beijing'''||China
+|-
+||1821|| ||||||||||||align=right|1,300,000||Beijing||China
+|-
+|rowspan=2|1825|| rowspan="2" | || rowspan="2" | || rowspan="2" | || rowspan="2" | || rowspan="2" | || rowspan="2" | || align="right" |1,350,000||Beijing||China
+|-
+|align=right|1,335,000||[[Greater London|London]]<br>(urban area)||[[United Kingdom]]
+|-
+||1841|| ||||||||||||align=right|1,948,000||London||United Kingdom
+|-
+||1850|| ||||||||||||align=right|2,320,000||London||United Kingdom
+|-
+||1851|| ||||||||||||align=right|2,362,000||London||United Kingdom
+|-
+||1861|| ||||||||||||align=right|2,803,000||London||United Kingdom
+|-
+||1875|| ||||||||||||align=right|4,241,000||London||United Kingdom
+|- style="border-top:2px solid gray;"
+||1900|| align="right" |6,600,000||'''London'''||United Kingdom||align=right|6,500,000||'''London'''||United Kingdom||align=right|6,480,000||'''London'''||United Kingdom
+|-
+||1914|| ||||||||||||align=right|7,419,000||London||United Kingdom
+|-
+||1925|| ||||||||||||align=right|7,774,000||[[New York metropolitan area|New York]]<br>(urban area)||[[United States]]
+|-
+||1936|| ||||||||||||align=right|10,150,000||New York||United States
+|-
+||1950|| ||||||||||||align=right|12,463,000||New York||United States
+|-
+||1965|| ||||||||||||align=right|15,000,000||[[Greater Tokyo Area|Tokyo]]<br>(urban area)||[[Japan]]
+|-
+||1975|| ||||||||||||align=right|20,500,000||Tokyo||Japan
+|- style="border-top:2px solid gray;"
+||2000|| align="right" |<ref>The population of Tokyo in AD 2000 is estimated at 26,700,000 in Morris's published text (p. 632), while the supporting material describes 26,400,000.</ref> 26,400,000||Tokyo||Japan||||||||||||
+|}
+
+== See also ==
+* [[Historical urban community sizes]], 7000 BC – 2000
+* [[List of largest European cities in history]]
+* [[List of largest cities]], present day
+* [[Estimates of historical world population]]
+* [[Valeriepieris circle]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [http://www.thingsmadethinkable.com/item/top_ten_cities_through_history.php Top Ten Cities Through History], animation showing the ten largest cities throughout history according to Chandler
+* [https://www.youtube.com/watch?v=_7jCioztj_c Top 20 Most Populated Cities in The World 1500 to 2100 (History + Projection)] 
+
+{{World's largest cities}}
+{{Cities}}
+{{Structural extremes}}
+
+{{DEFAULTSORT:List Of Largest Cities Throughout History}}
+[[Category:Urban geography]]
+[[Category:Historical geography lists]]
+[[Category:Lists of cities by population|*]]
+[[Category:Lists of cities (worldwide) by population|*]]
+[[Category:Record progressions|Cities]]
+[[Category:Demographic history]]
+[[Category:Cities-related lists of superlatives]]
+[[Category:History-related lists of superlatives|Cities]]
+[[Category:Largest things]]
