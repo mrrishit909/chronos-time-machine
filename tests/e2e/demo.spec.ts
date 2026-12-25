@@ -67,6 +67,13 @@ test("10,000 BCE -> drag to 500 BCE -> Rome -> expansion -> Rome vs Han -> trade
   // 7. jump to the modern era along the same continuous timeline
   await page.getByRole("button", { name: "Today" }).click();
   await expect.poll(() => year(page)).toBe(2025);
+  // the story camera rests on Central Asia, where the United States is behind the globe (its label only showed while the camera
+  // was still flying there), so select it: the camera turns to it
+  await page.keyboard.press("Control+k");
+  await page.getByPlaceholder(/Search states/).fill("United States");
+  await expect(page.getByRole("option").first()).toContainText("United States");
+  await page.keyboard.press("Enter");
+  await expect.poll(async () => (await state(page)).selected).toBe("united-states");
   await expect(page.locator(".plabel", { hasText: "United States" })).toBeVisible();
 
   // deep link restores the story chapter

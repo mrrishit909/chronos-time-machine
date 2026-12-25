@@ -115,6 +115,8 @@ flowchart LR
 | API (14 tests, every body validated against the OpenAPI document) | year 0 rejected on every endpoint; PostGIS bbox and point-in-boundary queries; time-valid relationships; citations stored with every fact and the database refusing year 0; authorization matrix; idempotent replay and 409; RLS against a WHERE-less query and a cross-tenant insert; audit chain; boundary outage 503; trace propagation; 429 |
 | Playwright (11 journeys) | the section 17 walk with deep-link restore; reduced motion (journeys and stories as instant states); keyboard only and the text timeline; boundary-service outage and recovery; GPU context loss; a continuous 12,000-year scrub; visual baselines for 3000 BCE, 500 BCE, 117 CE, 1279 CE and 1900 CE |
 
+The frame-time and load-time budgets in `tests/e2e/performance.spec.ts` depend on the hardware, so they are enforced on local macOS runs only; on CI (software WebGL on a shared runner) the spec still runs and records them.
+
 ### How illustrative are the borders?
 
 Each outline's land area at the year of a published peak-area estimate, compared for 27 polities:
